@@ -6,7 +6,7 @@
 
 ### 💻 Tech Stack
 
-*   **Languages:** Go, C# (.NET)
+*   **Languages:** Go, C#
 *   **Databases:** PostgreSQL
 *   **OS:** Arch Linux
 
